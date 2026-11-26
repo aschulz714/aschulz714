@@ -1,6 +1,6 @@
 # Alex Schulz
 
-**A CPA who builds practical software with AI.**
+**A CPA who builds working apps, data pipelines, and accounting automation with AI.**
 
 Ten years in finance operations — film production, family offices, real-estate development, aerospace, and marketplace operations — combined with a master's in Geospatial Intelligence (Maryland) and a graduate certificate in Digital Mapping (Kentucky). I work AI-native from the terminal, with Git as the audit trail and verification before trust.
 
