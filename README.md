@@ -8,7 +8,7 @@ Ten years in finance operations — film production, family offices, real-estate
 
 - [Portfolio](https://aschulz714.github.io/alex-schulz/) — five projects first, each with scale, method, and proof
 - [National Parcel Coverage](https://aschulz714.github.io/us-parcel-coverage/) — 143.9 million parcel records across 2,613 counties, assembled from free public sources ([code](https://github.com/aschulz714/us-parcel-coverage), [write-up](https://aschulz714.github.io/alex-schulz/work/national-parcel-coverage))
-- [WA Rail-Served Properties](https://aschulz714.github.io/wa-rail-properties/) — every parcel in Washington State with private rail access: 671 parcels, $9.4B in assessed value ([code](https://github.com/aschulz714/wa-rail-properties))
+- [WA Rail-Served Properties](https://aschulz714.github.io/wa-rail-properties/) — every parcel in Washington State with private rail access: 662 parcels, $9.4B in assessed value ([code](https://github.com/aschulz714/wa-rail-properties))
 - [Controlled Close Automation](https://aschulz714.github.io/alex-schulz/work/close-automation) — a finance-close cockpit with validation, approvals, idempotent posting, and an audit log
 
 **Operating standard:** a generated answer is a hypothesis; a tested, source-reconciled result is evidence.
