@@ -13,4 +13,4 @@ Ten years in finance operations — film production, family offices, real-estate
 
 **Operating standard:** a generated answer is a hypothesis; a tested, source-reconciled result is evidence.
 
-Lake Stevens, WA · [LinkedIn](https://www.linkedin.com/in/alex-schulz13/) · alex.j.schulz@gmail.com
+Lake Stevens, WA · [LinkedIn](https://www.linkedin.com/in/alex-schulz13/) · [alex@alexjschulz.com](mailto:alex@alexjschulz.com)
